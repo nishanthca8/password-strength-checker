@@ -7,19 +7,31 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="card">
-    <h1>Password Strength Checker</h1>
-    <p class="subtitle">100% client-side analysis — your password never leaves your browser.</p>
+  <!-- Ambient liquid light orbs behind the glass -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="glass-card">
+    <div class="glass-sheen" aria-hidden="true"></div>
+
+    <header class="card-header">
+      <div class="pill-badge">Local Vault Analysis</div>
+      <h1>Password Strength</h1>
+      <p class="subtitle">Zero network calls. Evaluated directly on your device.</p>
+    </header>
 
     <div class="input-group">
       <input
         type="password"
         id="password-input"
-        placeholder="Enter a password to test..."
+        placeholder="Enter password..."
         autocomplete="off"
         spellcheck="false"
       />
-      <button type="button" id="toggle-visibility" aria-label="Show password">Show</button>
+      <button type="button" id="toggle-visibility" class="glass-btn" aria-label="Show password">Show</button>
     </div>
 
     <div class="meter-container">
@@ -28,7 +40,7 @@
 
     <div class="stats">
       <span id="strength-label">Strength: <strong>Empty</strong></span>
-      <span id="crack-time">Est. crack time: <strong>—</strong></span>
+      <span id="crack-time">Crack time: <strong>—</strong></span>
     </div>
 
     <ul class="checklist" id="checklist">
@@ -40,8 +52,8 @@
     </ul>
 
     <div class="actions">
-      <button type="button" id="generate-btn" class="secondary-btn">Generate Strong Password</button>
-      <button type="button" id="copy-btn" class="secondary-btn">Copy</button>
+      <button type="button" id="generate-btn" class="glass-btn primary-glass">Generate Strong</button>
+      <button type="button" id="copy-btn" class="glass-btn">Copy</button>
     </div>
   </main>
 
